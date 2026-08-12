@@ -1,0 +1,35 @@
+h2{
+    color: blue;
+}
+input{
+    color: blue;
+}
+form{
+    text-align: center;
+}
+legend{
+    text-align: center;
+}
+
+#firsthead{
+    color: brown;
+}
+
+#secondhead{
+    color: chartreuse;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+body{
+    background-color: rgba(0, 111, 5, 0.2)
+    opacity: 0.5;
+}
+
+ul li a{
+    text-decoration: none;
+}
+
+ul li{
+    display: inline-block;
+    padding: 30px;
+}
